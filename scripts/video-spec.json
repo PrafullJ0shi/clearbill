@@ -1,0 +1,38 @@
+{
+  "accent": "#4A3558",
+  "display": "Gabarito",
+  "text": "Atkinson Hyperlegible",
+  "mono": "IBM Plex Mono",
+  "foot": "clearbill  \u00b7  tUSD8  \u00b7  Aevum Testnet invoice",
+  "slides": [
+    {
+      "title": "clearbill",
+      "body": "A one-page invoice paid in the official tUSD8 test stablecoin on QDay Aevum Testnet. A merchant creates a bill. A payer pays the exact amount. There is no fee.",
+      "seconds": 7
+    },
+    {
+      "title": "How it settles",
+      "body": "The contract is constructed with official tUSD8 at 0x456569838f1d43009A91ebA4263147Afd7233483, 6 decimals, on chain 44005. pay pulls that exact amount and sends it to the payee. Settlement on any other chain does not count.",
+      "seconds": 8
+    },
+    {
+      "title": "Tests",
+      "body": "Foundry covers an exact payment, a missing allowance, a second pay, a cancel, and bad inputs. The page uses the same rules in JavaScript.",
+      "cmd": "forge test && npm test",
+      "output": "ClearBillTest   5 passed   0 failed\nnode --test   3 passed   0 failed",
+      "seconds": 7
+    },
+    {
+      "title": "The demo page",
+      "body": "The public page is a simulator. The sample bill is a fixture. It does not send a transaction.",
+      "image": "/workspace/hackathons/clearbill/docs/assets/demo.png",
+      "seconds": 8,
+      "max_h": 620
+    },
+    {
+      "title": "What is still off-chain",
+      "body": "A live deploy needs free tQDAY and tUSD8 from the official faucet, a captcha page, or the Discord faucet command. Do not spend personal funds. If a faucet asks for a card or a deposit, stop.",
+      "seconds": 8
+    }
+  ]
+}

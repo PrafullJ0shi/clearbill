@@ -1,0 +1,11 @@
+{
+  "name": "clearbill",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A tUSD8 invoice on QDay Aevum Testnet. One bill, exact amount, no fee.",
+  "license": "MIT",
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node --test tests/bill.test.js"
+  }
+}
