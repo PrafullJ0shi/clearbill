@@ -141,6 +141,8 @@ scripts/deploy.md      Aevum Testnet deploy steps
 
 - Not deployed yet, so there is no on-chain bill to show.
 - The page keeps sample bills in the browser; it does not read the chain.
+- `pay` calls the token before it marks the bill paid. That is safe with a standard ERC-20 such
+  as tUSD8, but the contract should not be used with tokens that call back into the payer.
 - Testnet only, not audited.
 
 ## Credits
