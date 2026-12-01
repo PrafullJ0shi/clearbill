@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>clearbill</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Gabarito:wght@600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main>
+    <h1>clearbill</h1>
+    <p class="lead">A one-page invoice paid in the official tUSD8 test stablecoin on QDay Aevum Testnet. A merchant creates a bill. A payer approves tUSD8 and pays the exact amount. The contract sends the tokens to the payee. There is no fee. This page is a simulator of the same rules and does not send a transaction.</p>
+    <p id="status">Loading…</p>
+
+    <h2>Create a bill</h2>
+    <label for="payee">Payee address</label>
+    <input id="payee" type="text" spellcheck="false" value="0xB0B0000000000000000000000000000000000B0B">
+    <label for="amount">Amount (tUSD8, 6 decimals)</label>
+    <input id="amount" type="text" value="0.250000">
+    <label for="memo">Memo (at most 256 bytes)</label>
+    <textarea id="memo">Invoice 12 for design work</textarea>
+    <div class="row">
+      <button type="button" id="create">Create bill</button>
+      <button type="button" class="secondary" id="reset">Reset sample</button>
+    </div>
+
+    <h2>Bills</h2>
+    <div id="bills"></div>
+
+    <hr>
+    <h2>On-chain use</h2>
+    <p>Official tUSD8 on Aevum Testnet (chain 44005) is <code>0x456569838f1d43009A91ebA4263147Afd7233483</code>, with 6 decimals. Gas is tQDAY. The first claim of test tokens is at <a href="https://faucet.qday.info/en">faucet.qday.info</a> (a captcha page). Settlement on any other chain does not count for this challenge. A live ClearBill address will be recorded here after a free faucet claim and a broadcast. Do not spend personal funds.</p>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+QDay Aevum Testnet
+  Official links: https://qday.io/official-links (verified 10 November 2026)
+  Builder challenge: https://qday.io/builder-challenge
+  DoraHacks: https://dorahacks.io/hackathon/qday
+  Getting started: https://qday.io/news/aevum-testnet-getting-started
+  Starter kit notes (EVM Shanghai, tUSD8 details): https://github.com/qday-io/aevum-starter-kit
+
+  Chain ID: 44005 (0xABE5)
+  RPC: https://rpc-test.qday.info
+  Explorer: https://explorer-test.qday.info
+  Native gas: tQDAY, 18 decimals
+  tUSD8: 0x456569838f1d43009A91ebA4263147Afd7233483, 6 decimals
+  Faucet: https://faucet.qday.info/en  (first claim; captcha)
+  Faucet contract (later claims, needs gas): 0xE5074CBbd046AFb491EB8692abD6cF7ECCC6dEE5
+
+Do not use chain IDs 44001 or 44003. Those are the original QDay networks, not Aevum.
+This repository's MockUSD8 is for tests only. Official judging uses tUSD8 on Aevum Testnet.

@@ -1,0 +1,24 @@
+{
+  "network": "QDay Aevum Testnet",
+  "chainId": 44005,
+  "token": {
+    "symbol": "tUSD8",
+    "decimals": 6,
+    "address": "0x456569838f1d43009A91ebA4263147Afd7233483"
+  },
+  "contract": null,
+  "note": "The sample bill below is a fixture for the simulator. It is not a live Aevum transaction.",
+  "bills": [
+    {
+      "id": 1,
+      "issuer": "0xA11CE0000000000000000000000000000000A11CE",
+      "payee": "0xB0B0000000000000000000000000000000000B0B",
+      "amount": "250000",
+      "amountLabel": "0.250000 tUSD8",
+      "memo": "Invoice 12 for design work",
+      "paid": false,
+      "cancelled": false,
+      "payer": null
+    }
+  ]
+}
